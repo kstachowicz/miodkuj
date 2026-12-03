@@ -23,6 +23,10 @@ Miodkuj nie obiecuje obchodzenia wykrywaczy AI, tekstu „nie do wykrycia”, po
 | Claude Code | Zainstaluj plugin z marketplace | `/miodkuj:miodkuj` |
 | Codex | Zainstaluj plugin z marketplace | `$miodkuj` |
 
+## Bez obsługi skilli
+
+Skopiuj cały [samodzielny prompt](Prompt.md) do własnej instrukcji lub wiadomości dla agenta AI. Tekst do poprawy dołącz do wiadomości albo podaj w kolejnej. Prompt nie wymaga instalacji skilla ani dostępu do plików repozytorium.
+
 ## ChatGPT
 
 1. [Pobierz `miodkuj.skill`](https://github.com/bartekpucek/miodkuj/releases/latest/download/miodkuj.skill).
